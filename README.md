@@ -40,31 +40,33 @@ git clone https://github.com/your-username/real-estate-dashboard.git
 cd real-estate-dashboard
 npm install
 npm run dev
+```
 
 Open http://localhost:5173/
 
 ## 📁 Project Structure
+
 ```
 src/
 ├── components/
-│ └── PropertyCard.tsx 
+│   └── PropertyCard.tsx 
 ├── pages/
-│ ├── PropertyList.tsx
-│ ├── PropertyDetails.tsx 
-│ └── NotFound.tsx 
+│   ├── PropertyList.tsx
+│   ├── PropertyDetails.tsx 
+│   └── NotFound.tsx 
 ├── types/
-│ └── Property.ts 
+│   └── Property.ts 
 ├── index.css
 └── main.tsx
 ```
 
-📄 License
+## 📄 License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
-👨‍💻 Developer
 
-Your Name
+## 👨‍💻 Developer
 
-    Email: [rFarakhna@gmail.com](mailto:rFarakhna@gmail.com)
+**Rawan Farakhna**
 
-    LinkedIn: https://www.linkedin.com/in/rawanfarakhna/
+- Email: [rFarakhna@gmail.com](mailto:rFarakhna@gmail.com)
+- LinkedIn: https://www.linkedin.com/in/rawanfarakhna/
